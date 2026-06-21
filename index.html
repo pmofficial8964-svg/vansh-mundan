@@ -239,6 +239,11 @@
     <path d="M3 21V17H7V13H11V9H15V5H19V21H3Z" fill="none" stroke="#C97A12" stroke-width="1.6" stroke-linejoin="round"/>
     <circle cx="19" cy="3" r="1.6" fill="#F2C94C"/>
   </symbol>
+  <symbol id="ic-scissors" viewBox="0 0 24 24">
+    <circle cx="6" cy="6" r="2.6" fill="none" stroke="#8B1E3F" stroke-width="1.6"/>
+    <circle cx="6" cy="18" r="2.6" fill="none" stroke="#8B1E3F" stroke-width="1.6"/>
+    <path d="M8 7.5L20 19M8 16.5L20 5" stroke="#8B1E3F" stroke-width="1.6" stroke-linecap="round"/>
+  </symbol>
   <symbol id="ganpati" viewBox="0 0 120 120">
     <!-- crown -->
     <path d="M40 18 L48 4 L60 14 L72 4 L80 18 Z" fill="#C9871A"/>
@@ -292,7 +297,6 @@
     <div class="ceremony-sub">ॐ श्री गणेशाय नमः</div>
 
     <div class="name-chip">
-      <span style="color:rgba(255,255,255,.7); font-size:13px;">बाल</span>
       <span class="baby-name">दुर्वांश</span>
     </div>
 
@@ -319,12 +323,17 @@
         <div class="tlabel">तिथि</div>
         <div class="tvalue">11 जुलाई 2026<small>शनिवार</small></div>
       </div>
+      <div class="tile t-mundan">
+        <div class="tile-icon" style="background:var(--maroon-soft);"><svg><use href="#ic-scissors"/></svg></div>
+        <div class="tlabel">मुंडन संस्कार समय</div>
+        <div class="tvalue">सुबह 8:00 बजे<small>शुभ मुहूर्त</small></div>
+      </div>
       <div class="tile t-time">
         <div class="tile-icon"><svg><use href="#ic-clock"/></svg></div>
         <div class="tlabel">प्रतिभोज समय</div>
-        <div class="tvalue">1:00 PM<small>दोपहर से</small></div>
+        <div class="tvalue">दोपहर 1:00 बजे<small>से</small></div>
       </div>
-      <div class="tile t-stairs full">
+      <div class="tile t-stairs">
         <div class="tile-icon"><svg><use href="#ic-stairs"/></svg></div>
         <div class="tlabel">स्वर्ण सीढ़ी आरोहण</div>
         <div class="tvalue">दोपहर 1:00 बजे<small>प्रतिभोज समय के साथ</small></div>
@@ -416,10 +425,10 @@
     const ics = [
       'BEGIN:VCALENDAR','VERSION:2.0','BEGIN:VEVENT',
       'SUMMARY:दुर्वांश का मुंडन एवं कर्णछेदन संस्कार',
-      'DTSTART:20260711T073000Z',
-      'DTEND:20260711T120000Z',
+      'DTSTART:20260711T023000Z',
+      'DTEND:20260711T083000Z',
       'LOCATION:Kanhaiya Kunj, Khargone, Madhya Pradesh',
-      'DESCRIPTION:प्रतिभोज समय दोपहर 1 बजे से। संपर्क: Pritesh Mishra 8964869056',
+      'DESCRIPTION:मुंडन संस्कार सुबह 8 बजे से। प्रतिभोज समय दोपहर 1 बजे से। संपर्क: Pritesh Mishra 8964869056',
       'END:VEVENT','END:VCALENDAR'
     ].join('\r\n');
     const blob = new Blob([ics], {type:'text/calendar'});
